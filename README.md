@@ -7,4 +7,4 @@ RR Utilities ist der Host und Hub von Raisonix und Fachschaft Nachhilfe. Das bei
 
 > Vieles läuft statisch und lokal — lieber ein funktionierendes Werkzeug als ein totes Repo.
 
-[Host und Hub](https://rr-utilities.github.io/) · [Raisonix (Fachschaft Nachhilfe)](https://rr-utilities.github.io/forumdigitalis/index.html) · [Fachschaft Nachhilfe](https://rr-utilities.github.io/openlibrary/index.html)
+[Host und Hub](https://rr-utilities.github.io/) · [Raisonix (Forum digitalis)](https://rr-utilities.github.io/forumdigitalis/index.html) · [Fachschaft Nachhilfe (Open Library)](https://rr-utilities.github.io/openlibrary/index.html)
